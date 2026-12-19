@@ -1,11 +1,12 @@
 # Pokémon Green Translation
 
-Two English translations for the Japanese Game Boy release of Pokémon Green. Both have patches for cartridge revisions 1.0 and 1.1.
+Three English translations for the Japanese Game Boy release of Pokémon Green. Each has patches for cartridge revisions 1.0 and 1.1.
 
 ## Choose a translation
 
 - [Green translation](translations/green-translations.json) follows the Japanese style, names, and wording, including Green’s original Pokédex descriptions.
 - [EN-matched translation](translations/en-matched-translations.json) takes its names, dialogue, and Pokédex wording from the later official English releases, primarily U.S. Pokémon Red.
+- [Parity translation](translations/parity-translations.json) adapts the Green wording to the original Japanese ROM layout. It keeps code, pointer targets, and bank layouts at their original addresses. [Parity notes](translator/parity.md)
 
 ## Play with a patch
 
@@ -15,6 +16,7 @@ Use a BPS patcher with your clean Japanese Pokémon Green cartridge dump. Choose
 | --- | --- | --- |
 | Green | [green-translations-v1.0.bps](patches/green-translations-v1.0.bps?raw=true) | [green-translations-v1.1.bps](patches/green-translations-v1.1.bps?raw=true) |
 | EN-matched | [en-matched-translations-v1.0.bps](patches/en-matched-translations-v1.0.bps?raw=true) | [en-matched-translations-v1.1.bps](patches/en-matched-translations-v1.1.bps?raw=true) |
+| Parity | [parity-translations-v1.0.bps](patches/parity-translations-v1.0.bps?raw=true) | [parity-translations-v1.1.bps](patches/parity-translations-v1.1.bps?raw=true) |
 
 If you’re unsure which revision you have, check your clean dump’s SHA-1.
 
@@ -25,7 +27,7 @@ If you’re unsure which revision you have, check your clean dump’s SHA-1.
 
 ## Download the translation tool
 
-Use the Workbench to edit either translation, compare it with U.S. Red or original Green, and export your own patch.
+Use the Workbench to edit the Green and EN-matched translations, compare them with U.S. Red or original Green, and export your own patch. Parity uses a fixed-address manifest with a separate builder.
 
 [Download GameKit Translation Workbench](https://github.com/Wulf0123/gamekit-translation-workbench/releases/latest) · [Green setup instructions](translator/README.md)
 
