@@ -4,8 +4,8 @@
     "1.0": {
       "revision": "1.0",
       "base_sha1": "82c0eef40a5e2423699d9fd8ba15dfaa8b51d196",
-      "target_sha1": "a6823e9dfb884f739252e5563cc3600dff915500",
-      "changed_bytes": 80475,
+      "target_sha1": "0095095389f4086f1a9a94fcd7867c48a7b42164",
+      "changed_bytes": 80473,
       "counts": {
         "font": 2,
         "keyboard": 2,
@@ -7710,14 +7710,14 @@
           "label": "SaveScreenInfoText",
           "offset": 23741,
           "capacity": 39,
-          "bytes": "8faba0b8a4b14e81a0a3a6a4b24e83a4b74e8faba0b87fb3a8aca450",
+          "bytes": "8da0aca44e81a0a3a6a4b24e83a4b74e8faba0b87fb3a8aca450",
           "kind": "stock-layout menu"
         },
         {
           "label": "TextSpeedOptionText",
           "offset": 24074,
           "capacity": 28,
-          "bytes": "92afa4a4a34e7f85a0b2b37f7f7f8ca8a37f7f7f7f92abb650",
+          "bytes": "92afa4a4a34e7f85a0b2b37f7f7f8db1ac7f7f7f7f92abb650",
           "kind": "stock-layout menu"
         },
         {
@@ -8382,7 +8382,7 @@
           "label": "HoFPlayTimeText",
           "offset": 461072,
           "capacity": 7,
-          "bytes": "8faba0b89350",
+          "bytes": "93a8aca450c9",
           "kind": "terminated raw text"
         },
         {
@@ -23230,8 +23230,8 @@
     "1.1": {
       "revision": "1.1",
       "base_sha1": "4b97cd44aa3f0dd290bfe7b3ac17b7bd8270897b",
-      "target_sha1": "49a5e2c27866025ce809324c59265cbdd778433c",
-      "changed_bytes": 80441,
+      "target_sha1": "422df98927cdc84320777901f07bbd742c6697b9",
+      "changed_bytes": 80439,
       "counts": {
         "font": 2,
         "keyboard": 2,
@@ -30915,14 +30915,14 @@
           "label": "SaveScreenInfoText",
           "offset": 23650,
           "capacity": 39,
-          "bytes": "8faba0b8a4b14e81a0a3a6a4b24e83a4b74e8faba0b87fb3a8aca450",
+          "bytes": "8da0aca44e81a0a3a6a4b24e83a4b74e8faba0b87fb3a8aca450",
           "kind": "stock-layout menu"
         },
         {
           "label": "TextSpeedOptionText",
           "offset": 23983,
           "capacity": 28,
-          "bytes": "92afa4a4a34e7f85a0b2b37f7f7f8ca8a37f7f7f7f92abb650",
+          "bytes": "92afa4a4a34e7f85a0b2b37f7f7f8db1ac7f7f7f7f92abb650",
           "kind": "stock-layout menu"
         },
         {
@@ -31587,7 +31587,7 @@
           "label": "HoFPlayTimeText",
           "offset": 461072,
           "capacity": 7,
-          "bytes": "8faba0b89350",
+          "bytes": "93a8aca450c9",
           "kind": "terminated raw text"
         },
         {
