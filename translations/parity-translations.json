@@ -4,8 +4,8 @@
     "1.0": {
       "revision": "1.0",
       "base_sha1": "82c0eef40a5e2423699d9fd8ba15dfaa8b51d196",
-      "target_sha1": "0095095389f4086f1a9a94fcd7867c48a7b42164",
-      "changed_bytes": 80473,
+      "target_sha1": "45bd7a480fbc3625edcf626a5340ff9c3a73a009",
+      "changed_bytes": 80468,
       "counts": {
         "font": 2,
         "keyboard": 2,
@@ -7710,7 +7710,7 @@
           "label": "SaveScreenInfoText",
           "offset": 23741,
           "capacity": 39,
-          "bytes": "8da0aca44e81a0a3a6a4b24e83a4b74e8faba0b87fb3a8aca450",
+          "bytes": "8da0aca44e81a0a3a6a4b24e83a4b74e93a8aca450",
           "kind": "stock-layout menu"
         },
         {
@@ -23230,8 +23230,8 @@
     "1.1": {
       "revision": "1.1",
       "base_sha1": "4b97cd44aa3f0dd290bfe7b3ac17b7bd8270897b",
-      "target_sha1": "422df98927cdc84320777901f07bbd742c6697b9",
-      "changed_bytes": 80439,
+      "target_sha1": "d29a4757d4e1aae1c00eb1d2987881ae170842f6",
+      "changed_bytes": 80434,
       "counts": {
         "font": 2,
         "keyboard": 2,
@@ -30915,7 +30915,7 @@
           "label": "SaveScreenInfoText",
           "offset": 23650,
           "capacity": 39,
-          "bytes": "8da0aca44e81a0a3a6a4b24e83a4b74e8faba0b87fb3a8aca450",
+          "bytes": "8da0aca44e81a0a3a6a4b24e83a4b74e93a8aca450",
           "kind": "stock-layout menu"
         },
         {
