@@ -14,6 +14,12 @@ python3 translator/build-parity.py /path/to/japanese-green.gb translations/parit
 
 The original five-character name fields also apply on Pokédex detail pages. The original text areas require shorter wording and some item and move abbreviations. On gym statues and in the Japanese credits, some stock kana tiles can display as Latin glyphs.
 
+## Japanese credits and trade nicknames
+
+The kana patches preserve the original ROM and save layouts and use a small set of rendering hooks in existing ROM space. They show the original Japanese credits and NPC trade nicknames in the party and status screens, Bill’s PC, and battles. Apply the patch directly to the clean Japanese dump for your cartridge revision. [Patch downloads](../README.md#play-with-a-patch)
+
+For each revision, the kana build matched Japanese Green on 34 gameplay checks and all 26 credits screens. All nine NPC trade nicknames passed party, status, PC deposit and withdrawal, wild battle, and save reload checks.
+
 ## Verification
 
 Ordinary emulator play on both Japanese revisions and both Parity builds covered starting a new game, choosing a starter, completing the first rival battle, Route 1 encounters, delivering Oak's parcel, opening the Pokédex, and buying a Monster Ball for 200 yen. The same events, inventory changes, and purchase totals were observed. Pokédex heights and weights retain the Japanese metric units.
