@@ -16,7 +16,7 @@ Use a BPS patcher with your clean Japanese Pokémon Green cartridge dump. Choose
 | --- | --- | --- |
 | Green | [green-translations-v1.0.bps](patches/green-translations-v1.0.bps?raw=true) | [green-translations-v1.1.bps](patches/green-translations-v1.1.bps?raw=true) |
 | EN-matched | [en-matched-translations-v1.0.bps](patches/en-matched-translations-v1.0.bps?raw=true) | [en-matched-translations-v1.1.bps](patches/en-matched-translations-v1.1.bps?raw=true) |
-| Parity with Japanese kana | [green-parity-kana-v1.0.bps](patches/green-parity-kana-v1.0.bps?raw=true) | [green-parity-kana-v1.1.bps](patches/green-parity-kana-v1.1.bps?raw=true) |
+| Parity with Japanese kana | [green-parity-kana-v1.0-name-fix.bps](patches/green-parity-kana-v1.0-name-fix.bps?raw=true) | [green-parity-kana-v1.1-name-fix.bps](patches/green-parity-kana-v1.1-name-fix.bps?raw=true) |
 | Parity (original strict build) | [parity-translations-v1.0.bps](patches/parity-translations-v1.0.bps?raw=true) | [parity-translations-v1.1.bps](patches/parity-translations-v1.1.bps?raw=true) |
 
 Parity with Japanese kana restores the credits and original NPC trade nicknames. It uses the same clean Japanese cartridge dump as the original Parity patch. [Details and verification](translator/parity.md#japanese-credits-and-trade-nicknames)

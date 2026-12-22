@@ -20,6 +20,10 @@ The kana patches preserve the original ROM and save layouts and use a small set 
 
 For each revision, the kana build matched Japanese Green on 34 gameplay checks and all 26 credits screens. All nine NPC trade nicknames passed party, status, PC deposit and withdrawal, wild battle, and save reload checks.
 
+## Player name selection
+
+The current kana patches spell the player preset “Green” in the menu and in-game. The player menu uses “New” for custom names to fit the existing text space. All four player-name options were tested on revisions 1.0 and 1.1, including the full five-letter name after selection. [Earlier kana release](https://github.com/Wulf0123/pokegreen-translation/releases/tag/parity-kana-v1)
+
 ## Verification
 
 Ordinary emulator play on both Japanese revisions and both Parity builds covered starting a new game, choosing a starter, completing the first rival battle, Route 1 encounters, delivering Oak's parcel, opening the Pokédex, and buying a Monster Ball for 200 yen. The same events, inventory changes, and purchase totals were observed. Pokédex heights and weights retain the Japanese metric units.
