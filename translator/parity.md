@@ -1,12 +1,12 @@
 # Parity translation
 
-Parity adapts the Green translation to the original ROM layout of Japanese Pokémon Green 1.0 and 1.1. Its changes are confined to original text and font allocations and the global cartridge checksum. Code, pointer targets, bank boundaries, and the save layout keep their original locations.
+Parity adapts the Green translation to the original ROM layout of Japanese Pokémon Green 1.0 and 1.1. The original strict build confines its changes to original text and font allocations and the global cartridge checksum. Code, pointer targets, bank boundaries, and the save layout keep their original locations.
 
 ## Play or rebuild
 
 Apply the BPS for your clean Japanese cartridge revision. [Patch downloads and base checksums](../README.md#play-with-a-patch)
 
-The [Parity manifest](../translations/parity-translations.json) contains the edits for both revisions. The Python 3 builder selects the revision from your base ROM's SHA-1 and verifies the finished ROM.
+The [Parity manifest](../translations/parity-translations.json) and Python 3 builder reproduce the original strict build for either revision. The builder selects the revision from the base ROM’s SHA-1. [Download the latest kana patches](../README.md#play-with-a-patch)
 
 ```sh
 python3 translator/build-parity.py /path/to/japanese-green.gb translations/parity-translations.json green-parity.gb
@@ -23,6 +23,12 @@ For each revision, the kana build matched Japanese Green on 34 gameplay checks a
 ## Player name selection
 
 The current kana patches spell the player preset “Green” in the menu and in-game. The player menu uses “New” for custom names to fit the existing text space. All four player-name options were tested on revisions 1.0 and 1.1, including the full five-letter name after selection. [Earlier kana release](https://github.com/Wulf0123/pokegreen-translation/releases/tag/parity-kana-v1)
+
+## Dialogue and battle endings
+
+The current kana patches correct move-learning and send-out spacing, reflow dialogue around the prompt arrow, and account for the speaker names that the game adds to trainer results. They also clean up several Gym rewards and League closing scenes. The latest edits occupy existing text slots and preserve the original ROM and save layouts.
+
+Emulator fixtures ran all 348 trainer result scripts on each revision with an eight-character speaker name, and checked 26 Gym, League, and Hall of Fame closing scenes per revision. All 26 credits screens matched the earlier verified Japanese kana build pixel for pixel. [Earlier name-selection release](https://github.com/Wulf0123/pokegreen-translation/releases/tag/parity-kana-v2)
 
 ## Verification
 
