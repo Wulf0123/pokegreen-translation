@@ -30,6 +30,12 @@ The current kana patches correct move-learning and send-out spacing, reflow dial
 
 Emulator fixtures ran all 348 trainer result scripts on each revision with an eight-character speaker name, and checked 26 Gym, League, and Hall of Fame closing scenes per revision. All 26 credits screens matched the earlier verified Japanese kana build pixel for pixel. [Earlier name-selection release](https://github.com/Wulf0123/pokegreen-translation/releases/tag/parity-kana-v2)
 
+## Status and evolution
+
+The EXP panel clears the stray tiles next to the experience totals. Evolution messages give the original name and the evolved name their own lines, including when a Pokémon has a custom nickname. These fixes stay within the existing ROM and save layouts.
+
+Emulator checks on each revision covered the EXP panel for all 151 species at levels 16, 99, and 100, and all 72 evolution paths. This included 52 level-up, 16 stone, and four trade evolutions, plus three additional custom nickname cases. [Earlier dialogue and battle endings release](https://github.com/Wulf0123/pokegreen-translation/releases/tag/parity-kana-v3)
+
 ## Verification
 
 Ordinary emulator play on both Japanese revisions and both Parity builds covered starting a new game, choosing a starter, completing the first rival battle, Route 1 encounters, delivering Oak's parcel, opening the Pokédex, and buying a Monster Ball for 200 yen. The same events, inventory changes, and purchase totals were observed. Pokédex heights and weights retain the Japanese metric units.

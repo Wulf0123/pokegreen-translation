@@ -16,10 +16,10 @@ Use a BPS patcher with your clean Japanese Pokémon Green cartridge dump. Choose
 | --- | --- | --- |
 | Green | [green-translations-v1.0.bps](patches/green-translations-v1.0.bps?raw=true) | [green-translations-v1.1.bps](patches/green-translations-v1.1.bps?raw=true) |
 | EN-matched | [en-matched-translations-v1.0.bps](patches/en-matched-translations-v1.0.bps?raw=true) | [en-matched-translations-v1.1.bps](patches/en-matched-translations-v1.1.bps?raw=true) |
-| Parity with Japanese kana | [green-parity-kana-v1.0-endings-review.bps](patches/green-parity-kana-v1.0-endings-review.bps?raw=true) | [green-parity-kana-v1.1-endings-review.bps](patches/green-parity-kana-v1.1-endings-review.bps?raw=true) |
+| Parity with Japanese kana | [green-parity-kana-v1.0-status-evolution-fix.bps](patches/green-parity-kana-v1.0-status-evolution-fix.bps?raw=true) | [green-parity-kana-v1.1-status-evolution-fix.bps](patches/green-parity-kana-v1.1-status-evolution-fix.bps?raw=true) |
 | Parity (original strict build) | [parity-translations-v1.0.bps](patches/parity-translations-v1.0.bps?raw=true) | [parity-translations-v1.1.bps](patches/parity-translations-v1.1.bps?raw=true) |
 
-Parity with Japanese kana restores the credits and original NPC trade nicknames. The current patches also fix spacing and wrapping in move-learning messages and battle endings. [Parity notes](translator/parity.md#dialogue-and-battle-endings)
+Parity with Japanese kana restores the credits and original NPC trade nicknames. The current patches fix the EXP panel and evolution message spacing, and include the earlier fixes for move-learning messages and battle endings. [Parity notes](translator/parity.md#status-and-evolution)
 
 If you’re unsure which revision you have, check your clean dump’s SHA-1.
 
